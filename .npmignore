@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Binary
+cc-switcher
+
+# Pack files
+*.tgz
+
+# Source (bundled into dist/)
+src/
+CLAUDE.md
+plan.md
+tsconfig.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
