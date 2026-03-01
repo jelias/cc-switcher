@@ -1,6 +1,6 @@
 {
   "name": "cc-switcher",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Switch between multiple Claude Code accounts",
   "main": "dist/index.js",
   "type": "module",
